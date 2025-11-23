@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Weather 3D",
+  "description": "A modern, animated 3D-style weather monitoring application powered by Gemini. It provides real-time weather updates and forecasts with a visually stunning interface.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
